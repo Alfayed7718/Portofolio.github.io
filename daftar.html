@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- hiasan -->
+    <link rel="stylesheet" href="daftar.css">
+</head>
+
+<body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-logo" >Bakul <span>tes</span></a>
+
+        <div class="navbar-nav">
+            <a href="#home">Beranda</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#produk">Produk</a>
+            <a href="#contact">Kontak</a>
+        </div>
+
+        <div class="navbar-ekstra">
+            <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- hero -->
+    <section class="hero" id="home">
+        <main class="content">
+            <h1>Lorem, ipsum <span>dolor.</span></h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam, asperiores?</p>
+        </main>
+    </section>
+    <!-- hero end -->
+
+    <!-- About Section Start -->
+    <section id="about" class="about">
+        <!-- <div class="bubble-wrap"></div> -->
+
+        <h1><span>Tentang</span> Kami</h1>
+
+        <div class="row">
+            <div class="content">
+                <h2>lorem</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates placeat distinctio incidunt
+                    suscipit. Quas, quam!</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt dolorem reiciendis ipsa. Ipsam
+                    molestiae nam tempore eius odit doloribus iusto.</p>
+            </div>
+        </div>
+
+    </section>
+    <!-- About Section End -->
+
+    <!-- PRODUK -->
+    <section id="produk" class="produk">
+        <div class="container">
+            <h1>Produk</h1>
+            <a href="daftar.html" style="color: #ffffff;">
+                <div class="row">
+
+                    <div class="produk-card">
+                        <img src="../kertas kado.jfif" alt="1" class="produk-card-img">
+                        <h3 class="produk-card-title">Kertas Kado</h3>
+                    </div>
+                    <div class="produk-card">
+                        <img src="../kertas kado.jfif" alt="1" class="produk-card-img">
+                        <h3 class="produk-card-title">Kertas Kado</h3>
+                    </div>
+                    <div class="produk-card">
+                        <img src="../kertas kado.jfif" alt="1" class="produk-card-img">
+                        <h3 class="produk-card-title">Kertas Kado</h3>
+                    </div>
+                    <div class="produk-card">
+                        <img src="../kertas kado.jfif" alt="1" class="produk-card-img">
+                        <h3 class="produk-card-title">Kertas Kado</h3>
+                    </div>
+                    <div class="produk-card">
+                        <img src="../kertas kado.jfif" alt="1" class="produk-card-img">
+                        <h3 class="produk-card-title">Kertas Kado</h3>
+                    </div>
+                    <div class="produk-card">
+                        <img src="../kertas kado.jfif" alt="1" class="produk-card-img">
+                        <h3 class="produk-card-title">Kertas Kado</h3>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+    <!-- PRODUK END -->
+
+    <section class="dark-section"></section>
+
+
+    <div class="cloud cloud-left" style="color: #ffffff;"></div>
+    <div class="cloud cloud-fill-fill-left" style="color: #ffffff;"></div>
+    <div class="cloud cloud-fill-left" style="color: #ffffff;"></div>
+    <div class="cloud cloud-center" style="color: #ffffff;"></div>
+    <div class="cloud cloud-fill-right" style="color: #ffffff;"></div>
+    <div class="cloud cloud-fill-fill-right" style="color: #ffffff;"></div>
+
+    <div class="cloud cloud-right"></div>
+
+
+    <!-- icon -->
+    <script>
+        feather.replace();
+    </script>
+
+    <script>
+        const images = document.querySelectorAll('.produk-card-img');
+
+        images.forEach(img => {
+            img.addEventListener('mouseenter', () => {
+                images.forEach(other => {
+                    other.classList.add('dim');
+                    other.classList.remove('active');
+                });
+
+                img.classList.remove('dim');
+                img.classList.add('active');
+            });
+
+            img.addEventListener('mouseleave', () => {
+                images.forEach(other => {
+                    other.classList.remove('dim', 'active');
+                });
+            });
+        });
+    </script>
+
+
+    <!-- javascript -->
+    <script src="daftar.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,396 @@
+:root {
+    --Primary: #182228;
+    --secondary: #5B8FA7;
+    --bg: #F3F7F6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg);
+    overflow-x: hidden;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 7%;
+    background-color: rgba(24, 34, 40, 0.8);
+    border-bottom: 2px solid var(--secondary);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+}
+
+.navbar .navbar-logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--bg);
+    font-style: italic;
+}
+
+.navbar .navbar-logo span {
+    color: var(--secondary);
+}
+
+.navbar .navbar-nav a {
+    color: var(--bg);
+    display: inline-block;
+    font-size: 1.3rem;
+    margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+    color: var(--secondary);
+}
+
+.navbar .navbar-nav a::after {
+    content: '';
+    display: block;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid var(--secondary);
+    transform: scaleX(0);
+    transition: 0.2s linear;
+}
+
+.navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.5);
+}
+
+.navbar .navbar-ekstra a {
+    color: var(--bg);
+    margin: 0 1rem;
+}
+.navbar .navbar-ekstra a:hover {
+    color: var(--secondary);
+}
+
+#hamburger-menu {
+    display: none;
+}
+
+/* awan */
+.cloud {
+  --size: 1.8;
+
+    position: absolute;
+    bottom: -10px;
+    width: calc(220px * var(--size));
+    height: calc(70px * var(--size));
+    background: var(--bg);
+    border-radius: 100px;
+}
+
+.cloud::before,
+.cloud::after {
+    content: "";
+    position: absolute;
+    background: var(--bg);
+    border-radius: 50%;
+}
+
+.cloud::before {
+  width: calc(90px * var(--size));
+  height: calc(90px * var(--size));
+  top: calc(-45px * var(--size));
+  left: calc(25px * var(--size));
+}
+
+.cloud::after {
+  width: calc(120px * var(--size));
+  height: calc(120px * var(--size));
+  top: calc(-65px * var(--size));
+  right: calc(30px * var(--size));
+}
+
+/* Pojok – PALING BESAR */
+.cloud-left {
+  left: -200px;
+  --size: 2;
+  bottom: -10%;
+  z-index: 1;
+}
+
+.cloud-right {
+  right: -120px;
+  --size: 2;
+  bottom: -10%;
+  z-index: 1;
+}
+
+/* Tengah – PALING KECIL */
+.cloud-center {
+  left: 50%;
+  transform: translateX(-50%);
+  --size: 1.3;
+  bottom: -10%;
+  z-index: 3;
+}
+
+/* Pengisi – UKURAN SEDANG */
+.cloud-fill-left {
+  left: 5%;
+  --size: 1.8;
+  bottom: -10%;
+  z-index: 2;
+}
+
+.cloud-fill-right {
+  right: 10%;
+  --size: 1.8;
+  bottom: -10%;
+  z-index: 2;
+}
+
+.cloud-fill-fill-left {
+    left: 25%;
+    --size: 1.4;
+    bottom: -5%;
+}
+
+.cloud-fill-fill-right {
+    right: 25%;
+    --size: 1.4;
+    bottom: -5%;
+}
+
+
+/* hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url('../hola.jfif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero .content {
+    padding: 1.4rem 7%;
+    max-width: 60rem;
+    text-align: center;
+}
+
+.hero .content h1 {
+    font-size: 5em;
+    color: var(--bg);
+    text-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+    line-height: 1.2;
+}
+.hero .content h1 span {
+    color: var(--secondary);
+}
+
+.hero .content p {
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-top: 1rem;
+    
+}
+
+.hero::after {
+   content: '';
+    position: absolute;
+    left: 0;
+    bottom: 50px; 
+    width: 100%;
+    height: 120px; 
+    z-index: 15;
+    pointer-events: none;
+}
+
+/* About Section */
+.about {
+    position: relative;
+    z-index: 5;              
+    padding: 10rem 7% 30rem;  
+    text-align: center;
+    background-color: var(--bg);  
+}
+
+.about h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 2;
+}
+
+.about h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+
+
+.about .row {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+}
+
+.about .content {
+    max-width: 700px;
+}
+
+.about .content p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.about::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 150px; 
+    pointer-events: none;
+    z-index: 10;
+}
+
+#produk {
+    background-color: var(--Primary);
+    color: var(--bg);
+}
+
+.dark-section {
+    height: 100h;
+    background-color: var(--Primary);
+}
+
+/* PRODUK */
+.produk h1, .contact h1 {
+    padding-top: 10rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.produk .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5rem;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.produk .row .produk-card {
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.produk .row .produk-card img {
+    border-radius: 16px;
+    width: 200px;
+    height: auto;
+    transition: 
+    opacity 0.35s ease,
+    filter 0.45s ease,
+    transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+
+}
+
+.dim {
+    opacity: 0.3;
+    filter: grayscale(100%);
+}
+
+.active {
+    opacity: 1;
+    filter: grayscale(0);
+    transform: scale(1.05);
+}
+
+.produk .row .produk-card .produk-card-title {
+    margin: 0.5rem auto 0.5rem;
+}
+
+.produk .row .produk-card img:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 1);
+}
+/* PRODUK END */
+
+
+/* Media Queries */
+/* Laptop */
+@media (max-width: 13662px) {
+    html {
+        font-size: 75%;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    html {
+        font-size: 62.5%;
+    }
+
+    #hamburger-menu {
+        display: inline-block;
+    }
+
+    .navbar .navbar-nav {
+        position: absolute;
+        top: 100%;
+        right: -100%;   
+        background-color: var(--bg);
+        width: 30rem;
+        height: 100vh;
+        transition: 0.3s;
+    }
+
+    .navbar .navbar-nav.active {
+        right: 0;
+    }
+
+    .navbar .navbar-nav a {
+        color: var(--bg);
+        display: block;
+        margin: 1.5rem;
+        padding: 0.5rem;
+        font-size: 2rem;
+    }
+
+    .navbar .navbar-nav a::after {
+        transform-origin: 0 0;
+    }
+
+    .navbar .navbar-nav a:hover::after {
+        transform: scaleX(0,2);
+    }
+
+}
+
+/* Mobile Phone */
+@media (max-width: 450px) {
+    html {
+        font-size: 55%;
+    }
+}
