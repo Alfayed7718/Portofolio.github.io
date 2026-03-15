@@ -103,17 +103,20 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Image Modal Functionality
-  const sertifImage = document.getElementById('sertifImage');
+  const sertifImages = document.querySelectorAll('.sertif-image');
   const imageModal = document.getElementById('imageModal');
   const closeBtn = document.querySelector('.image-modal-close');
   const modalContent = document.querySelector('.image-modal-content');
   let currentZoom = 1;
 
-  if (sertifImage && imageModal) {
-    sertifImage.addEventListener('click', () => {
-      imageModal.classList.add('active');
-      currentZoom = 1;
-      modalContent.style.transform = 'scale(1)';
+  if (sertifImages.length && imageModal) {
+    sertifImages.forEach(img => {
+      img.addEventListener('click', () => {
+        modalContent.src = img.src; // Set modal image to clicked image
+        imageModal.classList.add('active');
+        currentZoom = 1;
+        modalContent.style.transform = 'scale(1)';
+      });
     });
 
     closeBtn.addEventListener('click', () => {
